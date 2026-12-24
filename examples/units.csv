@@ -1,0 +1,6 @@
+unit_id,buyer_name,buyer_phone,project,unit_type,promised_handover_date,grace_months,extension_months,extension_compensation_agreed,amount_paid_taka,agreement_compensation_pct,monthly_rent_taka,notice_sent_date,buyer_choice,cancel_application_date,refund_paid_taka,refund_instalments_paid,actual_handover_date
+F-7A,Example Buyer One,01710000001,Example Heights,flat,2025-06-30,3,0,,4200000,,25000,2025-11-01,refund,,500000,1,
+P-12,Example Buyer Two,01710000002,Example Town,plot,2025-09-30,0,6,no,1800000,10,0,,wait,,0,0,
+F-3B,Example Buyer Three,01710000003,Example Heights,flat,2026-03-31,3,0,,2600000,,18000,,undecided,,0,0,
+F-9C,Example Buyer Four,01710000004,Example Heights,flat,2026-12-31,3,0,,900000,,0,,cancel,2026-08-15,0,0,
+F-1A,Example Buyer Five,01710000005,Example Heights,flat,2025-12-31,0,0,,3100000,,0,,wait,,0,0,2025-12-20
