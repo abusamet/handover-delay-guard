@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "handover-delay-guard"
+version = "0.1.0"
+description = "Offline plot/flat handover-delay audit: compensation, rent while waiting, refund and cancellation deadlines (EN/BN)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["real-estate", "handover", "compensation", "refund", "bangladesh", "plot", "flat"]
+
+[project.scripts]
+handover-delay-guard = "handover_delay_guard.cli:main"
+
+[tool.setuptools]
+packages = ["handover_delay_guard"]
