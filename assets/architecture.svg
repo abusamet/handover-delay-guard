@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+  <rect width="1280" height="300" fill="#0A1428"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <rect x="40" y="110" width="200" height="84" rx="14" fill="#12264d" stroke="#36E6B4" stroke-width="2"/>
+    <text x="140" y="146" font-size="24" fill="#FFFFFF">units.csv</text>
+    <text x="140" y="176" font-size="17" fill="#C9D6F2">your booking sheet</text>
+    <rect x="330" y="110" width="240" height="84" rx="14" fill="#12264d" stroke="#FFC247" stroke-width="2"/>
+    <text x="450" y="146" font-size="24" fill="#FFFFFF">audit_unit</text>
+    <text x="450" y="176" font-size="17" fill="#C9D6F2">deadline · delay · verdict</text>
+    <rect x="660" y="110" width="260" height="84" rx="14" fill="#12264d" stroke="#36E6B4" stroke-width="2"/>
+    <text x="790" y="146" font-size="24" fill="#FFFFFF">policy engine</text>
+    <text x="790" y="176" font-size="17" fill="#C9D6F2">compensation · refund · cancel</text>
+    <rect x="1010" y="110" width="230" height="84" rx="14" fill="#12264d" stroke="#FFC247" stroke-width="2"/>
+    <text x="1125" y="146" font-size="24" fill="#FFFFFF">report</text>
+    <text x="1125" y="176" font-size="17" fill="#C9D6F2">text EN/BN · JSON · CSV</text>
+    <path d="M240 152 h84 M570 152 h84 M920 152 h84" stroke="#FFC247" stroke-width="4" marker-end="url(#a)"/>
+    <text x="640" y="62" font-size="28" font-weight="700" fill="#FFFFFF">handover-delay-guard — end-to-end flow</text>
+    <text x="640" y="252" font-size="18" fill="#8FA3C8">offline · zero dependencies · phones masked · rate source always shown</text>
+  </g>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#FFC247"/></marker></defs>
+</svg>

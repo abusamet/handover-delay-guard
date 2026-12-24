@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1428"/>
+      <stop offset="1" stop-color="#12264d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect x="0" y="336" width="1280" height="6" fill="#FFC247"/>
+  <circle cx="1120" cy="90" r="120" fill="none" stroke="#36E6B4" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="1120" cy="90" r="78" fill="none" stroke="#FFC247" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M1120 42 v48 l34 24" fill="none" stroke="#FFC247" stroke-width="7" stroke-linecap="round"/>
+  <text x="80" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">handover-delay-guard</text>
+  <text x="82" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#36E6B4">Plot/flat handover delays, compensation &amp; refund deadlines — audited offline</text>
+  <text x="82" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#C9D6F2">EN / BN drafts · zero dependencies · your sheet never leaves your machine</text>
+  <text x="82" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#8FA3C8">by Abu Samet Ibna Haque</text>
+</svg>
